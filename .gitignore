@@ -1,0 +1,12 @@
+# Ignore CSV data files (too large for GitHub)
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
