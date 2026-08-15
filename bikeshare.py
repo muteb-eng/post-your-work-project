@@ -9,10 +9,12 @@ import time
 import pandas as pd
 import numpy as np
 
-CITY_DATA = {'chicago': 'chicago.csv',
-             'new york city': 'new_york_city.csv',
-             'washington': 'washington.csv'}
-
+# Dictionary mapping city names to their corresponding CSV data files
+CITY_DATA_FILES = {
+    'chicago': 'chicago.csv',
+    'new york city': 'new_york_city.csv',
+    'washington': 'washington.csv'
+}
 
 def get_filters():
     """
@@ -26,7 +28,7 @@ def get_filters():
     print('Hello! Let\'s explore some US bikeshare data!')
 
     # Get user input for city (chicago, new york city, washington)
-    valid_cities = CITY_DATA.keys()
+    valid_cities = CITY_DATA_FILES.keys()
     city = input("\nWhich city would you like to explore? Chicago, New York City, or Washington?\n").lower()
     while city not in valid_cities:
         print("Sorry, I didn't catch that. Try again.")
@@ -51,7 +53,7 @@ def get_filters():
 
 
 def load_data(city, month, day):
-    df = pd.read_csv(CITY_DATA[city])
+    df = pd.read_csv(CITY_DATA_FILES[city])
     df['Start Time'] = pd.to_datetime(df['Start Time'])
     df['month'] = df['Start Time'].dt.month
     df['day_of_week'] = df['Start Time'].dt.day_name()
