@@ -1,27 +1,32 @@
->**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
-
-
-# Project Title
-
-Describe what your project is about and what it does
-
-## Information about how to use your project
-
-This could include:
-
-- Step-by-step instructions for installing or setting up your project.
-- Any software dependencies that need to be installed.
-- Instructions and examples for how to use your project, including any helpful code snippets.
-- Common issues and troubleshooting tips
-
-## Contribution guidelines
-
-If you welcome contributions, provide guidelines on how others can contribute to your project.
-
-## Credits
-
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+# Bikeshare Project
 
 ## Date created
+15 August 2026
 
-Include the date you created this project and README file.
+## Description
+This project uses Python to explore data related to bike share systems 
+for three major cities in the United States: **Chicago, New York City, and Washington**. 
+The script imports the data and answers interesting questions about it 
+by computing descriptive statistics. It also takes in raw user input 
+to create an interactive experience in the terminal to present these statistics.
+
+### Statistics computed:
+- **Popular times of travel** (most common month, day, hour)
+- **Popular stations and trip** (start station, end station, trip combination)
+- **Trip duration** (total and average travel time)
+- **User info** (counts by user type, gender, birth year)
+
+## Files used
+- `bikeshare.py`
+- `chicago.csv`
+- `new_york_city.csv`
+- `washington.csv`
+
+## Requirements
+- Python 3.x
+- pandas
+- numpy
+
+## Credits
+- [Udacity](https://www.udacity.com/) — Programming for Data Science Nanodegree
+- [Motivate](https://www.motivateco.com/) — bike share data provider
