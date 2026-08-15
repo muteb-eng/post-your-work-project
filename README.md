@@ -30,3 +30,9 @@ to create an interactive experience in the terminal to present these statistics.
 ## Credits
 - [Udacity](https://www.udacity.com/) — Programming for Data Science Nanodegree
 - [Motivate](https://www.motivateco.com/) — bike share data provider
+## How to Run
+1. Make sure Python 3 and the required libraries are installed.
+2. Place the data files (`chicago.csv`, `new_york_city.csv`, `washington.csv`) 
+   in the same directory as `bikeshare.py`.
+3. Run the script from the terminal:
+4. Follow the prompts to select a city, month, and day for filtering the data.
