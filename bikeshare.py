@@ -1,3 +1,9 @@
+"""
+Bikeshare Project
+This script analyzes bike share data for Chicago, New York City, and Washington.
+It allows the user to filter the data by city, month, and day, then displays
+descriptive statistics about bike share usage.
+"""
 import time
 import pandas as pd
 import numpy as np
@@ -7,7 +13,14 @@ CITY_DATA = {'chicago': 'chicago.csv',
              'washington': 'washington.csv'}
 
 
-def get_filters():
+def get_filters():"""
+    Asks the user to specify a city, month, and day to analyze.
+    
+    Returns:
+        (str) city - name of the city to analyze
+        (str) month - name of the month to filter by, or "all" to apply no month filter
+        (str) day - name of the day of week to filter by, or "all" to apply no day filter
+    """
     print('Hello! Let\'s explore some US bikeshare data!')
 
     city = ''
